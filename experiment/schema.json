@@ -1,0 +1,29 @@
+[
+  {
+    "namespace": "zenFolders",
+    "description": "Zen kenar çubuğu klasörlerine erişen köprü.",
+    "functions": [
+      {
+        "name": "list",
+        "type": "function",
+        "async": true,
+        "description": "Ana klasörleri ve alt klasörlerini döndürür.",
+        "parameters": []
+      },
+      {
+        "name": "addActiveTab",
+        "type": "function",
+        "async": true,
+        "description": "Etkin sekmeyi, ana klasörü için seçilen hedefe ekler ve sonucu bildirir.",
+        "parameters": [
+          {
+            "name": "targets",
+            "type": "object",
+            "additionalProperties": { "type": "string" },
+            "description": "Ana klasör id -> hedef klasör id"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 2,
+  "name": "Klasör'e ekle",
+  "version": "1.0.0",
+  "description": "Kısayolla açık sekmeyi, bulunduğu ana Zen klasörü için seçilen klasöre taşır.",
+  "browser_specific_settings": { "gecko": { "id": "klasore-ekle@local" } },
+  "permissions": ["storage"],
+  "background": { "scripts": ["background.js"] },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "commands": {
+    "add-to-folder": {
+      "suggested_key": { "default": "Alt+Shift+S", "mac": "MacCtrl+Shift+S" },
+      "description": "Klasör'e ekle"
+    }
+  },
+  "experiment_apis": {
+    "zenFolders": {
+      "schema": "experiment/schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "script": "experiment/api.js",
+        "paths": [["zenFolders"]]
+      }
+    }
+  }
+}
