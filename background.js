@@ -3,7 +3,7 @@
 browser.commands.onCommand.addListener(async command => {
   if (command !== "add-to-folder") return;
   if (!browser.zenFolders) {
-    // about:config'de köprü izni kapalı; ayar sayfası ne yapılacağını anlatır.
+    // Experiment APIs are disabled in about:config; the settings page explains what to do.
     await browser.runtime.openOptionsPage();
     return;
   }

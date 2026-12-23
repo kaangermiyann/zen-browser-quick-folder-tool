@@ -4,8 +4,6 @@ An extension for [Zen Browser](https://zen-browser.app) that files the current t
 
 Example: you set `Cart` as the destination for your `Shopping` folder, and a store is saved under `Shopping › Watches`. Press **Control+Shift+S** on one of that store's product pages and the product is added to `Cart`.
 
-The extension's own interface is in Turkish, where it appears as "Klasör'e ekle" ("Add to folder").
-
 ## How it works
 
 - **On a saved (pinned) tab:** the tab and its saved link stay where they are. A copy of the page opens in the background and is moved to the destination.
@@ -15,7 +13,7 @@ The extension's own interface is in Turkish, where it appears as "Klasör'e ekle
 
 ## Installation
 
-1. Run `./build.sh` to create `klasore-ekle.xpi`.
+1. Run `./build.sh` to create `quick-folder.xpi`.
 2. In `about:config`, set:
    - `extensions.experiments.enabled` → `true`
    - `xpinstall.signatures.required` → `false`
@@ -37,3 +35,7 @@ Tested on macOS with Zen 1.26b. The extension reaches Zen's internal folder code
 ```
 
 This starts a separate headless Zen with a temporary profile and does not touch your own. It requires macOS and `/Applications/Zen.app`.
+
+## License
+
+[MIT](LICENSE)

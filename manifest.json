@@ -1,8 +1,8 @@
 {
   "manifest_version": 2,
-  "name": "Klasör'e ekle",
+  "name": "Quick Folder",
   "version": "1.0.0",
-  "description": "Kısayolla açık sekmeyi, bulunduğu ana Zen klasörü için seçilen klasöre taşır.",
+  "description": "Files the current tab into the folder you chose for its top-level Zen folder, with one shortcut.",
   "browser_specific_settings": { "gecko": { "id": "klasore-ekle@local" } },
   "permissions": ["storage"],
   "background": { "scripts": ["background.js"] },
@@ -10,7 +10,7 @@
   "commands": {
     "add-to-folder": {
       "suggested_key": { "default": "Alt+Shift+S", "mac": "MacCtrl+Shift+S" },
-      "description": "Klasör'e ekle"
+      "description": "Add to folder"
     }
   },
   "experiment_apis": {

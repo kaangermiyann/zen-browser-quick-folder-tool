@@ -1,26 +1,26 @@
 [
   {
     "namespace": "zenFolders",
-    "description": "Zen kenar çubuğu klasörlerine erişen köprü.",
+    "description": "Bridge to Zen's sidebar folders.",
     "functions": [
       {
         "name": "list",
         "type": "function",
         "async": true,
-        "description": "Ana klasörleri ve alt klasörlerini döndürür.",
+        "description": "Returns the top-level folders and their subfolders.",
         "parameters": []
       },
       {
         "name": "addActiveTab",
         "type": "function",
         "async": true,
-        "description": "Etkin sekmeyi, ana klasörü için seçilen hedefe ekler ve sonucu bildirir.",
+        "description": "Files the active tab into the destination chosen for its top-level folder and reports the result.",
         "parameters": [
           {
             "name": "targets",
             "type": "object",
             "additionalProperties": { "type": "string" },
-            "description": "Ana klasör id -> hedef klasör id"
+            "description": "Top-level folder id -> destination folder id"
           }
         ]
       }
